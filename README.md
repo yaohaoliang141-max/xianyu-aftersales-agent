@@ -154,3 +154,7 @@ docs/                         本页用到的截图和视频
 两个技能也可以单独安装：[xianyu-1688-sync](https://github.com/yaohaoliang141-max/xianyu-1688-sync)、[xianyu-agree-return](https://github.com/yaohaoliang141-max/xianyu-agree-return)。
 
 换成其他 AI 时，把 `CLAUDE.md` 和两个 `SKILL.md` 一起交给它。它需要能操作浏览器，也能运行 Python。
+
+## 许可证
+
+[MIT](LICENSE)
